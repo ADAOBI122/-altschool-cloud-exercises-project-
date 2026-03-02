@@ -8,9 +8,7 @@
 ### Example 
 ```bash
  grep "Hello" file.txt 
-### Screenshot
 
-![grep screenshot](./images/grep.png)
 
 
 ## 2. kill
@@ -20,9 +18,6 @@
 ### Example 
 ```bash
  kill 12345
-### Screenshot
-
-![grep screenshot](./images/grep.png)
 
 
 ## 3. rmdir
@@ -32,9 +27,7 @@
 ### Example
 ```bash
  rmdir DirectoryName
-### Screenshot
 
-![grep screenshot](./images/grep.png)
 
 
 ## 4. find
@@ -44,9 +37,6 @@
 ###Example
 ```bash
   find /home/user/Documents -name "file.txt"
-### Screenshot
-
-![grep screenshot](./images/grep.png)
 
 
 ## 5.tree
@@ -56,9 +46,6 @@
 ###Example
 ```bash
  tree /home/user/Documents
-### Screenshot
-
-![grep screenshot](./images/grep.png)
 
 
 ## 6. Less
@@ -68,9 +55,6 @@
 ###Example
 ```bash
  ls -l /home/user/Documents | less
-### Screenshot
-
-![grep screenshot](./images/grep.png)
 
 
 ## 7.More
@@ -80,9 +64,6 @@
 ###Example 
 ```bash
  more /home/user/Document/file.txt
-### Screenshot
-
-![grep screenshot](./images/grep.png)
 
 
 ## 8. wc
@@ -92,10 +73,6 @@
 ###Example
 ```bash
  wc /home/user/Documents/file.txt
-### Screenshot
-
-![grep screenshot](./images/grep.png)
-
 
 
 ## 9. htop
@@ -105,9 +82,6 @@
 ###Example
 ```bash
  htop
-### Screenshot
-
-![grep screenshot](./images/grep.png)
 
 
 
@@ -119,6 +93,3 @@
 ```bash
  free -h 
 
-### Screenshot
-
-![grep screenshot](./images/grep.png)
